@@ -6,7 +6,7 @@
 
 Website: [ObotX.com](https://obotx.com)
 
-Technical repos: [DIY robot kit](https://github.com/obotx/diy-robot-kit) | [Mobile manipulator](https://github.com/obotx/mobile-manipulator) | [Motion planning](https://github.com/obotx/motion-planning) | [Teleoperation](https://github.com/obotx/robot-teleoperation) | [Digital twinning](https://github.com/obotx/digital-twinning)
+Technical repos: [DIY robot kit](https://github.com/obotx/diy-robot-kit) | [Mobile manipulator](https://github.com/obotx/mobile-manipulator) | [Motion planning](https://github.com/obotx/motion-planning) | [Teleoperation](https://github.com/obotx/robot-teleoperation) | [Digital twinning](https://github.com/obotx/digital-twinning) |  [3D-printed-robot](https://github.com/obotx/3D-printed-robot)
 
 
 ## Estimated cost: $1500 (one arm version) 
