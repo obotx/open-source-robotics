@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://obotx.github.io/open-source-robotics/sitemap.xml

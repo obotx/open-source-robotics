@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-source robotics for research, labs and education | ObotX</title>
+<meta name="description" content="ObotX open-source robotics: a modular platform for physical manipulation experiments, algorithm development and technical education. Start with the DIY robot arm.">
+<link rel="canonical" href="https://obotx.github.io/open-source-robotics/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Cpath d='M7 8h6v16H7zM19 8h6v16h-6z' fill='%23f4f4f4'/%3E%3Cpath d='M13 14h6v4h-6z' fill='%23e8742a'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ObotX">
+<meta property="og:title" content="Open-source robotics for research, labs and education | ObotX">
+<meta property="og:description" content="A modular open-source robot platform for manipulation experiments, algorithm development and technical education.">
+<meta property="og:image" content="https://obotx.github.io/open-source-robotics/images/social.jpg">
+<meta property="og:url" content="https://obotx.github.io/open-source-robotics/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Open-source robotics for research, labs and education | ObotX">
+<meta name="twitter:description" content="A modular open-source robot platform for manipulation experiments, algorithm development and technical education.">
+<meta name="twitter:image" content="https://obotx.github.io/open-source-robotics/images/social.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ObotX open-source robotics",
+  "url": "https://obotx.github.io/open-source-robotics/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ObotX",
+    "url": "https://obotx.com",
+    "email": "contact@obotx.com"
+  }
+}
+</script>
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(assets/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(assets/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(assets/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(assets/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+
+:root{color-scheme:light;--ink:#141414;--mute:#4d4d4d;--paper:#f6f5f2;--hair:#ddd9d2;--link:#1b4f72;--orange:#e8742a;--panel:#1c1c1c;--studio:#eceae4}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#121212;--ink:#f2f0ea;--mute:#b7b3aa;--hair:#2c2c2c;--link:#9ec4de;--studio:#1a1a1a;--panel:#0c0c0c}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 Barlow,"Segoe UI",system-ui,sans-serif}
+img,video{display:block;max-width:100%;height:auto}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,"Arial Narrow",sans-serif;font-weight:600;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,58px)}
+h3{font-size:clamp(24px,2.2vw,32px)}
+p{margin:0}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:clamp(56px,8vw,104px) 0 0}
+.lead{color:var(--mute);font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:62ch;margin-top:16px}
+.btn{display:inline-block;font-weight:600;text-decoration:none;border-radius:6px;padding:13px 22px;background:var(--orange);color:#1d0e03;border:2px solid var(--orange)}
+.btn:hover{background:#f58a45;border-color:#f58a45}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--hair)}
+.btn.line:hover{background:#0000000d}
+
+#top{background:var(--studio)}
+nav.main{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:18px 0;font-weight:500}
+nav.main a{color:var(--ink);text-decoration:none}
+nav.main a:hover{text-decoration:underline}
+nav.main .brand{display:flex;align-items:center;gap:12px;margin-right:auto;font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;font-size:26px}
+nav.main img{height:36px;width:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px 48px;align-items:center;padding:12px 0 56px}
+h1{font-size:clamp(46px,7vw,92px);line-height:.92;letter-spacing:-.01em}
+.hero p{font-size:clamp(18px,1.6vw,21px);line-height:1.5;margin-top:20px;max-width:40ch;color:var(--mute)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero img{width:100%;height:min(72vh,680px);object-fit:contain;object-position:center;border-radius:8px;background:#3f9a3c}
+.card img{width:100%;height:340px;object-fit:contain;background:#3f9a3c}
+
+.banner{margin-top:clamp(40px,6vw,72px);background:var(--panel);color:#f4f1ea;padding:clamp(28px,4vw,44px) 0}
+.banner .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;justify-content:space-between}
+.banner p{max-width:58ch;color:#d8d3c8;margin-top:10px}
+.banner a.btn{flex:none;max-width:100%;white-space:normal;text-align:center}
+
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:32px}
+.card{border:1px solid var(--hair);border-radius:8px;overflow:hidden;background:transparent}
+.card video{width:100%;background:#111}
+.card .txt{padding:18px 18px 22px}
+.card p{margin-top:10px;color:var(--mute)}
+
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--hair)}
+figcaption{margin-top:10px;color:var(--mute);font-size:16px}
+
+ol.steps{list-style:none;counter-reset:s;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 36px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;padding:18px 0;border-top:1px solid var(--hair)}
+ol.steps li::before{content:counter(s);font:600 40px/1 "Barlow Condensed",Barlow,sans-serif;color:var(--orange)}
+ol.steps a{font-weight:600}
+ol.steps span{display:block;color:var(--mute);line-height:1.45}
+
+.related{list-style:none;margin:28px 0 0;padding:0}
+.related li{border-bottom:1px solid var(--hair)}
+.related a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;font-weight:600;text-decoration:none}
+.related a:hover{text-decoration:underline}
+.related span{color:var(--mute);font-weight:400}
+
+.last{display:grid;grid-template-columns:1fr 1fr;gap:40px 72px;padding-bottom:clamp(56px,8vw,104px)}
+.last p{margin-top:14px;color:var(--mute)}
+footer{border-top:1px solid var(--hair);padding:26px 0 40px;color:var(--mute);font-size:16px}
+
+@media (max-width:860px){
+  .hero,.cards,.gallery,.last{grid-template-columns:minmax(0,1fr)}
+  nav.main .brand{width:100%}
+  .banner a.btn{width:100%}
+  .hero img{height:auto;max-height:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <nav class="main" aria-label="Main">
+      <a class="brand" href="#top"><img src="images/obotx-logo.png" width="386" height="125" alt="ObotX open source robotics"> </a>
+      <a href="#arm">DIY robot arm</a>
+      <a href="#platform">Platform</a>
+      <a href="#files">Technical files</a>
+      <a href="#research">Research and education</a>
+      <a href="https://obotx.com">obotx.com</a>
+      <a href="https://github.com/obotx/open-source-robotics">GitHub</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Open-source robotics for everyone</h1>
+        <p>A modular platform for physical manipulation experiments, algorithm development and technical education. Built for labs, classrooms and anyone who wants to study a real robot.</p>
+        <div class="go">
+          <a class="btn" href="https://github.com/obotx/open-source-diy-robot-arm">Open the DIY robot arm</a>
+          <a class="btn line" href="https://obotx.com">Visit obotx.com</a>
+        </div>
+      </div>
+      <img src="images/mobile-manipulator.jpg" width="1200" height="1600" alt="ObotX mobile manipulator with a wheeled base, vertical column, linear arm and gripper">
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="banner" id="arm" aria-labelledby="arm-title">
+  <div class="wrap">
+    <div>
+      <h2 id="arm-title">Build the open-source DIY robot arm</h2>
+      <p>Drawings, cutting files, assembly notes and control software for a table-top arm. This is the place to start if you want the technical files.</p>
+    </div>
+    <a class="btn" href="https://github.com/obotx/open-source-diy-robot-arm">Open the DIY robot arm</a>
+  </div>
+</section>
+
+<section class="wrap" id="platform">
+  <h2>The mobile manipulator</h2>
+  <p class="lead">The assembled ObotX robot is a wheeled base with a vertical column, a linear arm and a gripper. Photographs of the machine come from the DIY robot kit. Overview videos in this repository also show a two-arm layout.</p>
+  <div class="cards">
+    <article class="card">
+      <img src="images/mobile-manipulator-extended.jpg" width="1200" height="1600" loading="lazy" alt="The mobile manipulator with the arm raised and extended">
+      <div class="txt">
+        <h3>Assembled robot</h3>
+        <p>Bill of materials, wiring, firmware and Raspberry Pi software are in the DIY robot kit repository.</p>
+        <p><a href="https://github.com/obotx/diy-robot-kit">Open diy-robot-kit</a></p>
+      </div>
+    </article>
+    <article class="card">
+      <video src="media/two-arm-platform.mp4" poster="images/two-arm-platform.jpg" width="1920" height="1080" controls preload="metadata" aria-label="Video of the two-arm ObotX platform"></video>
+      <div class="txt">
+        <h3>One arm and two arms</h3>
+        <p>The overview clips show both layouts on a mobile base. Use the technical repositories for dimensions and design files.</p>
+      </div>
+    </article>
+  </div>
+  <div class="gallery">
+    <figure>
+      <img src="images/showreel-still.jpg" width="640" height="360" loading="lazy" alt="Still from the ObotX showreel: the mobile robot in a shop aisle">
+      <figcaption>Showreel still: indoor pick and place.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/manipulation-demo.jpg" width="1920" height="1080" loading="lazy" alt="A robot arm reaching toward a metal jug on a counter">
+      <figcaption>Manipulation demo from the project videos.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/showreel-outdoor.jpg" width="640" height="360" loading="lazy" alt="Still from the ObotX showreel: the mobile robot outdoors holding a garden tool">
+      <figcaption>Showreel still: outdoor use.</figcaption>
+    </figure>
+  </div>
+  <p class="lead">Watch the <a href="media/obotx_showreel_small.mp4">short showreel</a>, the <a href="media/manipulation-demo.mp4">manipulation demo</a>, or the full video on <a href="https://youtu.be/cr1q8plvLYg">YouTube</a>.</p>
+</section>
+
+<section class="wrap" id="files">
+  <h2>Where the technical files live</h2>
+  <p class="lead">This repository is the overview. CAD, firmware, simulation and build files are published in the technical ObotX repositories.</p>
+  <ul class="related">
+    <li><a href="https://github.com/obotx/open-source-diy-robot-arm">Open-source DIY robot arm <span>Drawings, DXF, STEP, software</span></a></li>
+    <li><a href="https://github.com/obotx/3D-printed-robot">3D-printed robot <span>STL, STEP, print list</span></a></li>
+    <li><a href="https://github.com/obotx/diy-robot-kit">DIY robot kit <span>BOM, firmware, Raspberry Pi</span></a></li>
+    <li><a href="https://github.com/obotx/mobile-manipulator">Mobile manipulator <span>ROS 2, Gazebo, MuJoCo</span></a></li>
+    <li><a href="https://github.com/obotx/motion-planning">Motion planning <span>Pick and place</span></a></li>
+    <li><a href="https://github.com/obotx/robot-teleoperation">Robot teleoperation <span>Hand tracking, ROS 2</span></a></li>
+    <li><a href="https://github.com/obotx/digital-twinning">Digital twinning <span>Object meshes</span></a></li>
+  </ul>
+</section>
+
+<section class="wrap" id="research">
+  <h2>Research, labs and robotics education</h2>
+  <p class="lead">Use the published arm and the printed robot as physical setups for kinematics, motion planning, teleoperation and pick and place. The ROS 2 repositories let a team try the same tasks in simulation first.</p>
+  <ol class="steps">
+    <li><div><a href="https://github.com/obotx/open-source-diy-robot-arm">Study the DIY arm</a><span>Start with the table-top robot and its build files.</span></div></li>
+    <li><div><a href="https://github.com/obotx/diy-robot-kit">Open the kit</a><span>Hardware and software for the assembled mobile manipulator.</span></div></li>
+    <li><div><a href="https://github.com/obotx/mobile-manipulator">Run ROS 2 models</a><span>Simulation of the mobile manipulator, including MoveIt.</span></div></li>
+    <li><div><a href="https://github.com/obotx/motion-planning">Plan a pick and place</a><span>Motion planning for the mobile manipulator.</span></div></li>
+  </ol>
+</section>
+
+<section class="wrap last" id="contact">
+  <div>
+    <h2>Related projects</h2>
+    <p>The <a href="https://github.com/obotx/open-source-diy-robot-arm">open-source DIY robot arm</a> and the <a href="https://github.com/obotx/3D-printed-robot">3D-printed robot</a> publish the same kind of project site as this page. The rest of the organisation is on <a href="https://github.com/obotx">GitHub</a>.</p>
+    <p>Company site: <a href="https://obotx.com">https://obotx.com</a></p>
+  </div>
+  <div>
+    <h2>Contact</h2>
+    <p>ObotX is a startup by Smart Devices P.S.A. Write to <a href="mailto:contact@obotx.com">contact@obotx.com</a> for research use, teaching or collaboration.</p>
+    <p>Licence terms for this repository are in <a href="https://github.com/obotx/open-source-robotics/blob/main/LICENCE.md">LICENCE.md</a>. The final licence is not ready yet, and use requires prior consent from ObotX.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 ObotX, Smart Devices P.S.A. <a href="https://obotx.com">obotx.com</a> · <a href="mailto:contact@obotx.com">contact@obotx.com</a> · <a href="https://github.com/obotx/open-source-diy-robot-arm">DIY robot arm</a>. The site uses the font Barlow (SIL Open Font License).</div>
+</footer>
+</body>
+</html>
